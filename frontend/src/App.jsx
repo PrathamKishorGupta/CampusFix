@@ -92,7 +92,7 @@ export default function App() {
       <header className="bg-[#112d26] text-white">
         <div className="mx-auto max-w-4xl px-4 pb-9 pt-6 sm:px-8">
           <div className="flex items-center justify-between gap-4">
-            <span className="text-xl font-bold tracking-tight">CampusFix</span>
+            <span className="text-xl font-bold tracking-tight">HostelFix</span>
             <span className="rounded-full bg-[#29483e] px-3 py-1 text-xs font-semibold text-[#ecffe9]">Hostel Maintainance</span>
           </div>
           <h1 className="mb-2 mt-7 text-3xl font-bold tracking-tight sm:text-4xl">Get campus issues fixed.</h1>
